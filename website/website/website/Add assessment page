@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAYCEDIS Productivity Assessment™</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<h2>PAYCEDIS</h2>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="assessment.html">Assessment</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<section class="container">
+
+<h1>PAYCEDIS Productivity Assessment™</h1>
+
+<p>
+Identify workflow bottlenecks, paperwork overload,
+reporting challenges and opportunities for automation.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Workflow Review</h3>
+<p>Evaluate existing business processes.</p>
+</div>
+
+<div class="card">
+<h3>Productivity Score</h3>
+<p>Measure operational efficiency.</p>
+</div>
+
+<div class="card">
+<h3>Recommendations</h3>
+<p>Receive practical improvement actions.</p>
+</div>
+
+</div>
+
+<br>
+
+<a href="contact.html" class="btn">
+Request Assessment
+</a>
+
+</section>
+
+<footer>
+<p>© 2026 PAYCEDIS</p>
+</footer>
+
+</body>
+</html>
